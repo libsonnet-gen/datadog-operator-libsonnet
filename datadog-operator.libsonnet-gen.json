@@ -1,0 +1,10 @@
+{
+  "description": "datadog-operator jsonnet library",
+  "groups": "datadoghq.com",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/DataDog/datadog-operator",
+    "crdPath": "config/crd/bases/v1",
+    "versionLimit": 4
+  }
+}
